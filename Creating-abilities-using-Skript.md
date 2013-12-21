@@ -9,11 +9,23 @@ Ok, so if you aren't familiar with Skript I think you should first get an idea o
 So you now know how Skript works and what it can do. Well then let's start creating our first ability.
 Let's say we want to create an ability called **LuckyFarmer**. What it should do is, whenever a player with this ability destroys a leave, there should be a chance to drop a golden apple.
 
+## Create a new skript
+Now that we got an idea of what we want to do, let's create a new skript at `plugins/Skript/scripts`.
+
 ## Register your new ability
-Let's register the ability right when our skript is being loaded. We will give it the id 9.
-`on load:
-	register new ability 9 name LuckyFarmer description "Leaves have a chance to drop a golden apple."`
+Let's register the ability right when our script is being loaded. We will give it the id 9.
+```
+on load:
+	register new ability 9 name LuckyFarmer description "Leaves have a chance to drop a golden apple."
+```
 
 ## Let's create an event
-We need an event when a player breaks a leave. (You can find all events and more documentation [here](http://njol.ch/projects/skript/doc/).)
-`[%player%] (can use|might use) ability [%integer%]`
+We need an event when a player breaks a leave. (You can find all events and more documentation [here](http://njol.ch/projects/skript/doc/).) Check out which effects and conditions BukkitGames add to Skript [here](https://github.com/ftbastler/BukkitGames-2.0/wiki/BukkitGames-syntax-elements-for-Skript).
+
+```
+on break of leaves:
+	player might use ability 9
+	chance of 10%:
+		drop 1 golden apple at the block
+	cooldown ability 9 of player for 15 seconds
+```
