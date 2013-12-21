@@ -27,4 +27,4 @@ Ok, so you are happy with your kit? Then let's add it to the BukkitGames!
 
 6 - Execute the command `/bghelper kit <kitname> <cost> <abilityIDs>`
 
-F.e. `/bghelper kit Archer 5 7,8,9 The Archer is a good kit for player who don't fight with a sword.` would create a new kit called **Archer** with the **items of your inventory**, a **cost of 5$** and the **abilities 7, 8 and 9**.
+F.e. `/bghelper kit Archer 5 7,8,9 The Archer is a good kit for player who don't fight with a sword.` would create a new kit called **Archer** with the **items of your inventory**, a **cost of 5$** and the **abilities 7, 8 and 9**. If you don't want the kit to have any abilities, just put a 0.
