@@ -22,6 +22,6 @@ Download the helper here. Put it on your server and restart it.
 ### Creating the kit
 Ok, so you are happy with your kit? Then let's add it to the BukkitGames!
 
-6 - Execute the command `/bghelper kit <kitname> <cost> <abilityIDs>`
+6 - Execute the command `/bghelper kit <kitname> <cost> <abilityIDs> <description>`
 
-F.e. `/bghelper kit Archer 5 7,8,9` would create a new kit called **Archer** with the **items of your inventory**, a **cost of 5$** and the **abilities 7, 8 and 9**.
+F.e. `/bghelper kit Archer 5 7,8,9 The Archer is a good kit for player who don't want to fight with a sword.` would create a new kit called **Archer** with the **items of your inventory**, a **cost of 5$**, the **abilities 7, 8 and 9** and the **given description**.
