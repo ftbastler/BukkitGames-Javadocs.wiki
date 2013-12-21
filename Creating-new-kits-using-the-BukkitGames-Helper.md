@@ -4,6 +4,8 @@
 
 2 -  Now **temporarily disable** the BukkitGames plugin (by f.e. moving it somewhere else or renaming it) before using the helper plugin. After you are done creating kits, remove the helper plugin and enable the BukkitGames plugin again. 
 
+You can now download the helper [here](https://www.dropbox.com/s/qwg6n48pntgtsm5/BukkitGamesHelper.jar), put in on your server and restart your server.
+
 ## Let's create a new kit
 ### Before we start
 3 - Empty your inventory (f.e. using /clear)
