@@ -6,9 +6,7 @@
 
 ## Let's create a new kit
 ### Before we start
-3 - Empty your inventory
-
-4 - Switch to survival mode
+3 - Empty your inventory (f.e. using /clear)
 
 ### Setting up items
 5 - You can now add items to your inventory the kit should contain.
@@ -22,6 +20,8 @@
 
 ### Creating the kit
 Ok, so you are happy with your kit? Then let's add it to the BukkitGames!
+
+4 - Switch to survival mode (if you aren't already)
 
 8 - Execute the command `/bghelper kit <kitname> <cost> <abilityIDs>`
 
