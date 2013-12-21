@@ -10,7 +10,7 @@ So you now know how Skript works and what it can do. Well then let's start creat
 Let's say we want to create an ability called **LuckyFarmer**. What it should do is, whenever a player with this ability destroys a leave, there should be a chance to drop a golden apple.
 
 ## Create a new skript
-Now that we got an idea of what we want to do, let's create a new skript at `plugins/Skript/scripts`.
+Now that we got an idea of what we want to do, let's create a new skript at `plugins/Skript/scripts`. I will name it `luckyfarmer ability.sk` but you can name it whatever you want. Just make sure the file ending is `.sk`.
 
 ## Register your new ability
 Let's register the ability right when our script is being loaded. We will give it the id 9.
@@ -29,3 +29,5 @@ on break of leaves:
 		drop 1 golden apple at the block
 	cooldown ability 9 of player for 15 seconds
 ```
+
+You can find the whole script [here](https://www.dropbox.com/s/3i661g2fvvrxk8m/luckyfarmer%20ability.sk).
