@@ -20,7 +20,6 @@ Download the helper here. Put it on your server and restart it.
 
 
 ### Creating the kit
-_Now it gets a little bit more difficult - pay attention!_
 6. Ok, so you are happy with your kit? Then let's add it to the BukkitGames!
 7. Execute the command `/bghelper kit <kitname> <cost> <abilityIDs>`
 F.e. `/bghelper kit Master 5 7,8,9` would create a new kit called Master with the items of your inventory, a cost of 5$ and the abilities 7, 8 and 9.
