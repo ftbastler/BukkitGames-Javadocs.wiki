@@ -13,10 +13,10 @@ Let's say we want to create an ability called **LuckyFarmer**. What it should do
 Now that we got an idea of what we want to do, let's create a new skript at `plugins/Skript/scripts`. I will name it `luckyfarmer ability.sk` but you can name it whatever you want. Just make sure the file ending is `.sk`.
 
 ## Register your new ability
-Let's register the ability right **when our script is being loaded**. We will give it the id 9.
+Let's register the ability right when our script is being loaded. We will give it the id 9. Notice the "" around the name and the description. 
 ```
 on load:
-	register new ability 9 name LuckyFarmer description "Leaves have a chance to drop a golden apple."
+	register new ability 9 name "LuckyFarmer" description "Leaves have a chance to drop a golden apple."
 ```
 
 ## Let's create an event
