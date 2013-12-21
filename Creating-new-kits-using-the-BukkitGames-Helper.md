@@ -9,11 +9,14 @@ Download the helper here. Put it on your server and restart it.
 ## Let's create a new kit
 ### Before we start
 1 - Empty your inventory
+
 2 - Switch to survival mode
 
 ### Setting up items
 3 - You can now add items to your inventory the kit should contain.
+
 4 - After you are done, select an item you want to use as icon for the kit.
+
 5 - Put this item in the far upper right corner of your opened inventory **(see image)**.
 
 ![Image](https://dl-web.dropbox.com/get/BukkitGames/inv_show.png?w=AACjc7AdU4pbm3Ff9Hox32IlkIcyXadFeadRZQSJig4IqA)
