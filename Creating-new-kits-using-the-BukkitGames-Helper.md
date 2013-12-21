@@ -1,6 +1,7 @@
 # The BukkitGames Helper
 ## Before doing anything
 1 - **Run the BukkitGames plugin at least once** if you haven't done this already. (It needs to create the configuration files)
+
 2 -  Now **temporarily disable** the BukkitGames plugin (by f.e. moving it somewhere else or renaming it) before using the helper plugin. After you are done creating kits, remove the helper plugin and enable the BukkitGames plugin again. 
 
 ## Let's create a new kit
