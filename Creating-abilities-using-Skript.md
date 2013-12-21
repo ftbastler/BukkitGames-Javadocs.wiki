@@ -1,5 +1,5 @@
 # Intro
-So you are just a normal server owner? You have no idea of Java (or just hate it) but you still want to create new abilities for the BukkitGames? Well then here is the solution: [Skript](http://dev.bukkit.org/bukkit-plugins/skript/) Skript by Njolbrim is a plugin that allows you to customize Minecraft's mechanics with simple scripts written in plain English sentences. That's it.
+So you are just a normal server owner? You have no idea of Java (or just hate it) but you still want to create new abilities for the BukkitGames?  (If not then [click here](http://ftbastler.github.io/BukkitGames-2.0/doc/)) Well then here is the solution: [Skript](http://dev.bukkit.org/bukkit-plugins/skript/). Skript by Njolbrim is a plugin that allows you to customize Minecraft's mechanics with simple scripts written in plain English sentences. That's it.
 
 # Let's start
 Ok, so if you aren't familiar with Skript I think you should first get an idea of how Skript works. This [tutorial](http://njol.ch/projects/skript/tutorial/) should help you with that. (If you want to know even more check [this](http://dev.bukkit.org/bukkit-plugins/skript/pages/general-tutorial/) out, too.)
