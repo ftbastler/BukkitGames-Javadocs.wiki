@@ -1,0 +1,1 @@
+Welcome to the BukkitGames-2.0 wiki!
