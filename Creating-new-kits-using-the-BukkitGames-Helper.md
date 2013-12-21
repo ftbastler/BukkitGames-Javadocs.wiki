@@ -9,11 +9,11 @@
 3 - Empty your inventory (f.e. using /clear)
 
 ### Setting up items
-5 - You can now add items to your inventory the kit should contain.
+4 - You can now add items to your inventory the kit should contain.
 
-6 - After you are done, select an item you want to use as icon for the kit.
+5 - After you are done, select an item you want to use as icon for the kit.
 
-7 - Put this item in the far upper right corner of your opened inventory **(see image)**.
+6 - Put this item in the far upper right corner of your opened inventory **(see image)**.
 
 ![Image](https://dl-web.dropbox.com/get/BukkitGames/inv_show.png?w=AACjc7AdU4pbm3Ff9Hox32IlkIcyXadFeadRZQSJig4IqA)
 
@@ -21,7 +21,7 @@
 ### Creating the kit
 Ok, so you are happy with your kit? Then let's add it to the BukkitGames!
 
-4 - Switch to survival mode (if you aren't already)
+7 - Switch to survival mode (if you aren't already)
 
 8 - Execute the command `/bghelper kit <kitname> <cost> <abilityIDs>`
 
