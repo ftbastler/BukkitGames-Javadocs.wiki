@@ -13,14 +13,14 @@ Let's say we want to create an ability called **LuckyFarmer**. What it should do
 Now that we got an idea of what we want to do, let's create a new skript at `plugins/Skript/scripts`. I will name it `luckyfarmer ability.sk` but you can name it whatever you want. Just make sure the file ending is `.sk`.
 
 ## Register your new ability
-Let's register the ability right when our script is being loaded. We will give it the id 9.
+Let's register the ability right **when our script is being loaded**. We will give it the id 9.
 ```
 on load:
 	register new ability 9 name LuckyFarmer description "Leaves have a chance to drop a golden apple."
 ```
 
 ## Let's create an event
-We need an event when a player breaks a leave. (You can find all events and more documentation [here](http://njol.ch/projects/skript/doc/).) Check out which effects and conditions BukkitGames add to Skript [here](https://github.com/ftbastler/BukkitGames-2.0/wiki/BukkitGames-syntax-elements-for-Skript).
+We need an event when a player breaks a leave. (You can find all events and more documentation [here](http://njol.ch/projects/skript/doc/).) **Check out which effects and conditions BukkitGames adds to Skript [here](https://github.com/ftbastler/BukkitGames-2.0/wiki/BukkitGames-syntax-elements-for-Skript).**
 
 ```
 on break of leaves:
