@@ -27,6 +27,8 @@ Ok, so you are happy with your kit? Then let's add it to the BukkitGames!
 
 8 - Execute the command `/bghelper kit <kitname> <cost> <abilityIDs>`
 
+9 - Want to create another kit? Start again from step 3.
+
 ### **Some examples for commands**
 
 `/bghelper kit Archer 5 7,8,9` 
