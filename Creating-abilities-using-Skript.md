@@ -21,6 +21,7 @@ on load:
 
 ## Let's create an event
 We need an event when a player breaks a leave. (You can find all events and more documentation [here](http://njol.ch/projects/skript/doc/).) **Check out which effects and conditions BukkitGames adds to Skript [here](https://github.com/ftbastler/BukkitGames-2.0/wiki/BukkitGames-syntax-elements-for-Skript).**
+So in this event if the player has the ability and the ability is not on cooldown (using `player might use ability 9`. Then with a chance of 10% we will drop a golden apple. Last, we will set the ability of that player on cooldown, so he doesn't get an overload of golden apples.
 
 ```
 on break of leaves:
