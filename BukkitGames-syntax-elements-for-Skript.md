@@ -20,3 +20,19 @@ This checks if a player can use the ability with the given id at the moment. Thi
 `%player% (has|does have) ability [%integer%]`
 
 This checks if a player has the ability. (E.g. the kit he selected has the ability). This will ignore if the ability is on cooldown or not.
+
+# Events
+## Game start
+`on game (starts|start|started)`
+
+This event is called when the game starts.
+
+## Game enable
+`game (enables|enable|enabled|fighting begins)`
+
+Called when the invincibility is turned off.
+
+## Game end
+`game (ends|ended|end)`
+
+Called when the game ends.
