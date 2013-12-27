@@ -31,4 +31,15 @@ on break of leaves:
 	cooldown ability 9 of player for 15 seconds
 ```
 
+## Let's give it a potion effect
+I think we should also give this ability a downside to make it fair. And because golden apples can really make you loose your mind, let's add nausea to the player right after invincibility turned off. Note that we are using the `%player% has ability %id%` in this case, because we want to give the potion effect to the player even when his ability is currently on cooldown.
+
+```
+on game enable:
+	loop all players:
+		loop-player has ability 9
+		apply nausea 1 to loop-player for 10 seconds
+```
+
+
 You can find the whole script [here](https://www.dropbox.com/s/3i661g2fvvrxk8m/luckyfarmer%20ability.sk).
