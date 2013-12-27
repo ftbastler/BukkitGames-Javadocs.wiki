@@ -3,6 +3,7 @@ So you are just a normal server owner? You have no idea of Java (or just hate it
 
 # Let's start
 Ok, so if you aren't familiar with Skript I think you should first get an idea of how Skript works. This [tutorial](http://njol.ch/projects/skript/tutorial/) should help you with that. (If you want to know even more check [this](http://dev.bukkit.org/bukkit-plugins/skript/pages/general-tutorial/) out, too.)
+**Check out which things BukkitGames adds to Skript [here](https://github.com/ftbastler/BukkitGames-2.0/wiki/BukkitGames-syntax-elements-for-Skript).**
 
 # Write your first ability
 ## Let's think of an ability
@@ -21,7 +22,7 @@ on load:
 ```
 
 ## Let's create an event
-We need an event when a player breaks a leave. (You can find all events and more documentation [here](http://njol.ch/projects/skript/doc/).) **Check out which effects and conditions BukkitGames adds to Skript [here](https://github.com/ftbastler/BukkitGames-2.0/wiki/BukkitGames-syntax-elements-for-Skript).**
+We need an event when a player breaks a leave. (You can find all events and more documentation [here](http://njol.ch/projects/skript/doc/).)
 So in this event if the player has the ability and the ability is not on cooldown (using `player might use ability 9`.) Then with a chance of 10% we will drop a golden apple. Last, we will set the ability of that player on cooldown, so he doesn't get an overload of golden apples.
 
 ```
