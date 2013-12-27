@@ -15,6 +15,7 @@ Now that we got an idea of what we want to do, let's create a new skript at `plu
 ## Register your new ability
 Let's register the ability right when our script is being loaded. We will give it the id 9. Notice the `""` around the name and the description. 
 ```
+# Hi, this is a comment! :) Let's register the ability.
 on load:
 	register new ability 9 name "LuckyFarmer" description "Leaves have a chance to drop a golden apple."
 ```
@@ -24,6 +25,7 @@ We need an event when a player breaks a leave. (You can find all events and more
 So in this event if the player has the ability and the ability is not on cooldown (using `player might use ability 9`.) Then with a chance of 10% we will drop a golden apple. Last, we will set the ability of that player on cooldown, so he doesn't get an overload of golden apples.
 
 ```
+# Let's make it drop golden apples when a tribute with this ability breaks a leave
 on break of leaves:
 	player might use ability 9
 	chance of 10%:
@@ -35,6 +37,7 @@ on break of leaves:
 I think we should also give this ability a downside to make it fair. And because golden apples can really make you loose your mind, let's add nausea to the player right after invincibility turned off. Note that we are using the `%player% has ability %id%` in this case, because we want to give the potion effect to the player even when his ability is currently on cooldown.
 
 ```
+# Give all tributs with this ability a potion effect when invincibility ends
 on game enable:
 	loop all players:
 		loop-player has ability 9
