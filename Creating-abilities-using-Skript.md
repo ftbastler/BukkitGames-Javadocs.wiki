@@ -47,3 +47,4 @@ on game enable:
 
 
 You can find the whole script [here](https://www.dropbox.com/s/l4irx4lwe4ashr5/9-LuckyFarmer.sk).
+There are even more scripts for abilities listed [here](https://www.dropbox.com/sh/6ab5yziic6xm6gs/3YEVT_Cbc2).
