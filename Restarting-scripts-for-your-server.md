@@ -2,7 +2,7 @@
 As you know, BukkitGames shuts down your server. With the following scripts you can make your server perform a restart.
 
 # Windows
-The line `java -jar craftbukkit.jar` makes your server start, read about that [http://wiki.bukkit.org/Setting_up_a_server](here).
+The line `java -jar craftbukkit.jar` makes your server start, read about that [here](http://wiki.bukkit.org/Setting_up_a_server).
 
 ```
 @echo off
@@ -17,7 +17,7 @@ GOTO START
 ```
 
 # Mac
-The line `java -jar craftbukkit.jar` makes your server start, read about that [http://wiki.bukkit.org/Setting_up_a_server](here).
+The line `java -jar craftbukkit.jar` makes your server start, read about that [here](http://wiki.bukkit.org/Setting_up_a_server).
 
 ```
 #!/bin/bash
