@@ -15,8 +15,8 @@ Create a new file called `bg-settings.yml` in your world folder. In my case (my 
 WORLD_BORDER_RADIUS: 350
 
 # Set the radius for the circle around spawn the players will be spawned on.
-PLAYER_SPAWN_RADIUS: 10
+PLAYER_SPAWN_RADIUS: 15
 
 # If set to true, feast and cornucopia will be protected.
-PROTECT_STRUCTURES: true
+PROTECT_STRUCTURES: false
 ```
