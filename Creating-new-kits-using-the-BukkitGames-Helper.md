@@ -33,16 +33,16 @@ Ok, so you are happy with your kit? Then let's add it to the BukkitGames!
 
 `/bghelper kit Archer 5 7,8,9` 
 
-This would create a new kit called **Archer** with the **items of your inventory**, a **cost of 5$** and the **abilities 7, 8 and 9**.
+This would create a new kit called **Archer** with the **items of your inventory**, a **cost of 5 credits** and the **abilities 7, 8 and 9**.
 
 ***
 
 `/bghelper kit King -1 0` 
 
-This would create a new kit called **King** with the **items of your inventory**, a **cost of -1$** (which means you can only access this kit using permissions) and **no abilities**.
+This would create a new kit called **King** with the **items of your inventory**, a **cost of -1 credits** (which means you can only access this kit using permissions) and **no abilities**.
 
 ***
 
 `/bghelper kit Barbarian 0 8` 
 
-This would create a new kit called **Barbarian** with the **items of your inventory**, a **cost of 0$** (which means this kit is free to use) and the **ability 8**.
+This would create a new kit called **Barbarian** with the **items of your inventory**, a **cost of 0 credits** (which means this kit is free to use) and the **ability 8**.
