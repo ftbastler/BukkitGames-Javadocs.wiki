@@ -28,4 +28,4 @@ So you might come across the issue that your world's spawn position is not where
 3. Download [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer-nbt-editor-for-windows-and-mac/) and run it. Now navigate to `saves > your_world_name > level.dat > Data` (see picture) and there you will find `SpawnX, SpawnY and SpawnZ`. You can now edit those values and change them to the coordinates you have written down.
 4. Now save it, close NBTExplorer and move your world to your server (as described above).
 
-![NBTExplorer with world name "a"](https://dl.dropboxusercontent.com/s/6acxdquat7li817/nbtexplorer.png)
+![NBTExplorer with world name 'a'](https://dl.dropboxusercontent.com/s/6acxdquat7li817/nbtexplorer.png)
