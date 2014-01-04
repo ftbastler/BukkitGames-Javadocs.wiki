@@ -1,4 +1,8 @@
-# The BukkitGames Helper
+# Intro
+Just to get this straight: I don't recommend to change stuff in the `kit.yml`. You can run into errors pretty fast.
+For creating new kits follow the tutorial below. For tweak kits you can still edit the `kit.yml` file, just be careful.
+
+# Using the BukkitGames Helper
 ## Before doing anything
 1 - **Run the BukkitGames plugin at least once** if you haven't done this already. (It needs to create the configuration files)
 
