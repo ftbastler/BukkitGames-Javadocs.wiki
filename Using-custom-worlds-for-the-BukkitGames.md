@@ -7,6 +7,7 @@ Ok, so what you need to do is create a folder called `worlds` in the folder `/pl
 
 ## A note
 In the config you can find the option `RANDOM_WORLD_PICKING`. Basically this makes it even more fun to play. When the server starts it decides if it uses a custom world or a random generated one. So you get some kinda variation. :)
+**Also important:** To avoid having people complain about feast and cornucopia messing up their custom worlds I disabled them by default for any custom world. So if you want to make BukkitGames generate those you would need a custom world config as described below.
 
 ## Per-world-settings
 You added your worlds but you also want to customize the world border radius and stuff like that for each world? Well, we got you covered!
@@ -22,6 +23,9 @@ PLAYER_SPAWN_RADIUS: 15
 
 # If set to true, feast and cornucopia will be protected.
 PROTECT_STRUCTURES: false
+
+# Let's enable feast as well
+GENERATE_FEAST: true
 ```
 
 ## Changing the world's spawn
