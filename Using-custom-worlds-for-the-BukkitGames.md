@@ -7,10 +7,12 @@ Ok, so what you need to do is create a folder called `worlds` in the folder `/pl
 
 ## A note
 In the config you can find the option `RANDOM_WORLD_PICKING`. Basically this makes it even more fun to play. When the server starts it decides if it uses a custom world or a random generated one. So you get some kinda variation. :)
+
 **Also important:** To avoid having people complain about feast and cornucopia messing up their custom worlds I disabled them by default for any custom world. So if you want to make BukkitGames generate those you would need a custom world config as described below.
 
 ## Per-world-settings
 You added your worlds but you also want to customize the world border radius and stuff like that for each world? Well, we got you covered!
+
 Create a new file called `bg-settings.yml` in your world folder. In my case (my world name is `DeathMatchWorld`) this would be `/plugins/BukkitGames/worlds/DeathMatchWorld/`. In this configuration file **you can override all setting in your default `config.yml`**. Note that you don't have to have all configuration options in here, just use the ones you want to change for this world.
 
 ```yaml
