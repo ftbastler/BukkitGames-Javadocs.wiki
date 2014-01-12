@@ -21,7 +21,7 @@ You can now download the helper [here](https://www.dropbox.com/s/qwg6n48pntgtsm5
 
 6 - Put this item in the far upper right corner of your opened inventory **(see image)**.
 
-![Image](https://dl-web.dropbox.com/get/BukkitGames/inv_show.png?w=AACjc7AdU4pbm3Ff9Hox32IlkIcyXadFeadRZQSJig4IqA)
+![Image](http://img4host.net/upload/1212255652d27bc45ef6d.png)
 
 
 ### Creating the kit
