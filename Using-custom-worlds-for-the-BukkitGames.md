@@ -42,4 +42,4 @@ So you might come across the issue that your world's spawn position is not where
 4. Now save it, close NBTExplorer and move your world to your server (as described above).
 
 
-![NBTExplorer with world name 'a'](https://dl.dropboxusercontent.com/s/6acxdquat7li817/nbtexplorer.png)
+![NBTExplorer with world name 'a'](http://img4host.net/upload/1212265852d27c02c7001.png)
