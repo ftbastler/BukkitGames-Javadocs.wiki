@@ -1,0 +1,1 @@
+The wiki moved. Please [click here](https://bitbucket.org/ftbastler/bukkitgames/wiki/Home).
